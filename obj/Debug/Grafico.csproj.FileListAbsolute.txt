@@ -1,0 +1,30 @@
+C:\Users\u23135\Documents\Paint Chico\paint\Grafico\bin\Debug\Grafico.exe.config
+C:\Users\u23135\Documents\Paint Chico\paint\Grafico\bin\Debug\Grafico.exe
+C:\Users\u23135\Documents\Paint Chico\paint\Grafico\bin\Debug\Grafico.pdb
+C:\Users\u23135\Documents\Paint Chico\paint\Grafico\obj\Debug\Grafico.csproj.AssemblyReference.cache
+C:\Users\u23135\Documents\Paint Chico\paint\Grafico\obj\Debug\Grafico.Properties.Resources.resources
+C:\Users\u23135\Documents\Paint Chico\paint\Grafico\obj\Debug\Grafico.csproj.GenerateResource.cache
+C:\Users\u23135\Documents\Paint Chico\paint\Grafico\obj\Debug\Grafico.csproj.CoreCompileInputs.cache
+C:\Users\u23135\Documents\Paint Chico\paint\Grafico\obj\Debug\Grafico.exe
+C:\Users\u23135\Documents\Paint Chico\paint\Grafico\obj\Debug\Grafico.pdb
+Z:\Técnico\4 semestre\Estrutura de Dados\Projetos\paint\Grafico\obj\Debug\Grafico.csproj.AssemblyReference.cache
+Z:\Técnico\4 semestre\Estrutura de Dados\Projetos\paint\Grafico\obj\Debug\Grafico.Properties.Resources.resources
+Z:\Técnico\4 semestre\Estrutura de Dados\Projetos\paint\Grafico\obj\Debug\Grafico.csproj.GenerateResource.cache
+Z:\Técnico\4 semestre\Estrutura de Dados\Projetos\paint\Grafico\obj\Debug\Grafico.csproj.CoreCompileInputs.cache
+Z:\Técnico\4 semestre\Estrutura de Dados\Projetos\paint\Grafico\obj\Debug\Grafico.exe
+Z:\Técnico\4 semestre\Estrutura de Dados\Projetos\paint\Grafico\obj\Debug\Grafico.pdb
+Z:\Técnico\4 semestre\Estrutura de Dados\Projetos\paint\Grafico\bin\Debug\Grafico.exe.config
+Z:\Técnico\4 semestre\Estrutura de Dados\Projetos\paint\Grafico\bin\Debug\Grafico.exe
+Z:\Técnico\4 semestre\Estrutura de Dados\Projetos\paint\Grafico\bin\Debug\Grafico.pdb
+Z:\Técnico\4 semestre\Estrutura de Dados\Projetos\paint\Grafico\obj\Debug\Grafico.DesenhoGrafico.resources
+C:\Users\u23135\Documents\Paint Chico\paint\Grafico\obj\Debug\Grafico.DesenhoGrafico.resources
+C:\Users\ionma\Desktop\paint\paint\Grafico\bin\Debug\Grafico.exe.config
+C:\Users\ionma\Desktop\paint\paint\Grafico\bin\Debug\Grafico.exe
+C:\Users\ionma\Desktop\paint\paint\Grafico\bin\Debug\Grafico.pdb
+C:\Users\ionma\Desktop\paint\paint\Grafico\obj\Debug\Grafico.csproj.AssemblyReference.cache
+C:\Users\ionma\Desktop\paint\paint\Grafico\obj\Debug\Grafico.DesenhoGrafico.resources
+C:\Users\ionma\Desktop\paint\paint\Grafico\obj\Debug\Grafico.Properties.Resources.resources
+C:\Users\ionma\Desktop\paint\paint\Grafico\obj\Debug\Grafico.csproj.GenerateResource.cache
+C:\Users\ionma\Desktop\paint\paint\Grafico\obj\Debug\Grafico.csproj.CoreCompileInputs.cache
+C:\Users\ionma\Desktop\paint\paint\Grafico\obj\Debug\Grafico.exe
+C:\Users\ionma\Desktop\paint\paint\Grafico\obj\Debug\Grafico.pdb
